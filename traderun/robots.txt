@@ -1,0 +1,10 @@
+# Content Signals (https://contentsignals.org): how automated systems may use this site's content.
+#   search   = building a search index and showing links/snippets
+#   ai-input = using content as input to an AI answer (retrieval, grounding)
+#   ai-train = training or fine-tuning AI models
+User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://traderun.au/sitemaps.xml

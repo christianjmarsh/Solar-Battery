@@ -1,0 +1,9 @@
+# BEGIN TradeRun Markdown
+# Put this block at the very TOP of public_html/.htaccess (above "# BEGIN LSCACHE").
+# LiteSpeed would otherwise answer Accept: text/markdown requests with the cached HTML page.
+<IfModule LiteSpeed>
+RewriteEngine On
+RewriteCond %{HTTP_ACCEPT} text/(x-)?markdown [NC]
+RewriteRule .* - [E=Cache-Control:no-cache]
+</IfModule>
+# END TradeRun Markdown
